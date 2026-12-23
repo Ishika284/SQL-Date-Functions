@@ -1,0 +1,15 @@
+SELECT * FROM companydb.employees_dataset;
+SELECT Department, sum(Salary) FROM employees_dataset Group by Department; 
+SELECT Department, count(EmployeeID) from employees_dataset Group by Department;
+SELECT Department, avg(Salary) FROM employees_dataset Group by Department; 
+select Department, min(Salary), max(Salary) From employees_dataset Group by Department;
+Select JoiningDate,employees_dataset from employees_dataset order by JoiningDate asc;
+Select EmployeeName, Salary from employees_dataset order by salary desc;
+select JoiningDate, year(JoiningDate) from employees_dataset;
+select JoiningDate, month(JoiningDate) from employees_dataset;
+select curdate() from employees_dataset;
+select employeename, datediff(curdate(),Joiningdate) from employees_dataset;
+select Salary,floor(Salary) from employees_dataset;
+select Salary,ceil(Salary) from employees_dataset;
+select * from employees_dataset where bonus = "";
+select department, sum(salary) as new_salary from employees_dataset group by department order by new_salary asc;
